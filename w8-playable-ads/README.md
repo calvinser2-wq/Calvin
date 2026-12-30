@@ -5,7 +5,7 @@ Two playable ads and a Lens Studio kit for the Week 8 tutorial.
 | Folder | What it is |
 | --- | --- |
 | `ad1-starve-the-monster/` | Ad 1. `index.html` is the finished single file, `src/` is the readable source before the fonts are inlined. |
-| `ad2-lids-down/` | Ad 2. Copy of the code from the second AI builder. |
+| `ad2-lids-down/` | Ad 2. Built by Netlify Agent Runners, with the corrections listed in the process document. |
 | `docs/` | Process document, prompts, Lens Studio kit and submission message. |
 | `tools/` | Build script and the scripted play-through used for testing. |
 
