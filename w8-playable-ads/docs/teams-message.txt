@@ -1,0 +1,9 @@
+Week 8: playable ads for my FYP, Debug the City
+
+Ad 1, Starve the Monster (Claude): https://starve-the-monster-calvin1112.vercel.app
+Drag the litter into the right bin before the Trash Monster steals it.
+
+Ad 2, Lids Down (Netlify Agent Runners): https://lids-down-debug-the-city.netlify.app
+Slam the lid when a pest comes. Keep it open when rubbish comes.
+
+Both open on a phone with no login and take about 30 seconds. They are concepts, so the button opens a real clean-up mission instead of a store page.
